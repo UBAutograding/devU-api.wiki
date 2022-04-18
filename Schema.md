@@ -51,7 +51,5 @@ All entities also have
 * maxScore
 
 
------- Everything above this line exists in the code. Everything below need to be built ------
-
-
+**------ Everything above this line exists in the code. Everything below need to be built ------**
 
