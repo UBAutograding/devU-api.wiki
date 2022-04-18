@@ -45,5 +45,13 @@ All entities also have
 * submittedBy (foreign key of the user making the submission. Will match the userId for normal submissions. Will be different if instructor/ta is creating the submission or if a regrade request was made. Regrades create a new submission)
 * orignalSubmissionId (null for normal submissions. Matches the original submission id for regrades. Number of non-nulls for a user is the number of submissions)
 
+**AssignmentProblem**
+* assignmentId (foreign key of the assignment)
+* problemName
+* maxScore
+
+
+------ Everything above this line exists in the code. Everything below need to be built ------
+
 
 
