@@ -4,10 +4,12 @@ All entities also have
 * updatedAt
 * deletedAt (If null, it's not deleted)
 
+
 **User**
 * email
 * externalId (eg. School id number)
 * preferredName
+
 
 **Course**
 * name (eg. Computer Science 2)
@@ -16,11 +18,13 @@ All entities also have
 * startDate
 * endDate
 
+
 **UserCourse** - Links a user to a course
 * userId (foreign key of the user)
 * courseId (foreign key of the course)
 * level (student, ta, or instructor)
 * dropped (Boolean)
+
 
 **Assignment**
 * courseId (foreign key of the course)
@@ -35,6 +39,7 @@ All entities also have
 * maxSubmissions (if null, infinite submissions allowed)
 * disableHandins (Boolean)
 
+
 **Submission**
 * courseId (foreign key of the course)
 * assignmentId (foreign key of the assignment)
@@ -45,11 +50,12 @@ All entities also have
 * submittedBy (foreign key of the user making the submission. Will match the userId for normal submissions. Will be different if instructor/ta is creating the submission or if a regrade request was made. Regrades create a new submission)
 * orignalSubmissionId (null for normal submissions. Matches the original submission id for regrades. Number of non-nulls for a user is the number of submissions)
 
+
 **AssignmentProblem**
 * assignmentId (foreign key of the assignment)
 * problemName
 * maxScore
 
 
-**------ Everything above this line exists in the code. Everything below need to be built ------**
+**------ Everything above this line exists in the code. Everything below needs to be built ------**
 
